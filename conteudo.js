@@ -22,7 +22,7 @@ const CONTEUDO = {
 // [arquivo, legenda]
   fotos: [
     ['imagens/ramos.jpg', 'Procissão do Domingo de Ramos, em 29 de março de 2026'],
-    ['imagens/visita.jpg', 'Visita de Dom Juarez à comunidade'],
+    ['imagens/visita.jpg', 'Visita de Dom Juarez à comunidade, em 27 de maio'],
   ],
 
   // Planilha do Google: Arquivo > Compartilhar > Publicar na Web > escolha a aba > CSV.
